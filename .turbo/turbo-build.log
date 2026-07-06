@@ -1,0 +1,53 @@
+
+> web@0.1.0 build
+> next build
+
+▲ Next.js 16.2.9 (Turbopack)
+
+⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+  Creating an optimized production build ...
+✓ Compiled successfully in 1997ms
+  Running TypeScript ...
+  Finished TypeScript in 1952ms ...
+  Collecting page data using 9 workers ...
+  Generating static pages using 9 workers (0/27) ...
+  Generating static pages using 9 workers (6/27) 
+  Generating static pages using 9 workers (13/27) 
+  Generating static pages using 9 workers (20/27) 
+✓ Generating static pages using 9 workers (27/27) in 182ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ƒ /
+├ ○ /_not-found
+├ ○ /about
+├ ○ /admin
+├ ○ /admin/audit-logs
+├ ○ /admin/banners
+├ ○ /admin/billing
+├ ○ /admin/categories
+├ ○ /admin/coupons
+├ ○ /admin/customers
+├ ○ /admin/inventory
+├ ○ /admin/offers
+├ ○ /admin/orders
+├ ○ /admin/products
+├ ○ /admin/reports
+├ ○ /admin/settings
+├ ○ /cart
+├ ƒ /categories
+├ ○ /checkout
+├ ○ /contact
+├ ○ /login
+├ ƒ /offers
+├ ○ /orders
+├ ○ /products
+├ ƒ /products/[slug]
+└ ○ /signin
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
